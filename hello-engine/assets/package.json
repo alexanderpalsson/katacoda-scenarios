@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "enigma.js": "2.4.0",
-    "ws": "7.0.0"
+    "ws": "7.5.11"
   },
   "devDependencies": {
     "@babel/core": "7.4.5",
